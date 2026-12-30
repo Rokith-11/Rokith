@@ -1,2 +1,1 @@
-def rokith():
-    return "Rokith -Wake up to reality "
+print("Rokith ")
